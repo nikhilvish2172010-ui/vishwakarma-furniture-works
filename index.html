@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vishwakarma Furniture Works — thoughtfully made furniture and completed projects.">
+<title>Vishwakarma Furniture Works</title>
+<style>
+:root{--navy:#172b3a;--navy2:#203d50;--gold:#c8a66a;--cream:#f6f3ed;--ink:#202a30;--muted:#68757b;--white:#fff;--line:#e5e1d9;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}button,input,textarea{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;letter-spacing:.09em;color:var(--navy);font-size:15px}.brand small{display:block;font-size:9px;letter-spacing:.24em;color:#987747;margin-top:4px}
+nav{display:flex;gap:22px;align-items:center}nav a{font-size:13px;text-decoration:none;color:#44525a;font-weight:600}
+.btn{border:0;border-radius:999px;padding:12px 18px;background:var(--navy);color:#fff;font-weight:700;font-size:13px}.btn.gold{background:var(--gold);color:#172b3a}.btn.light{background:#fff;color:var(--navy);border:1px solid var(--line)}.btn.small{padding:8px 12px;font-size:12px}
+.hero{background:linear-gradient(115deg,#152a39 0%,#203f50 58%,#314d58 100%);color:#fff;overflow:hidden}
+.hero-inner{max-width:1160px;margin:auto;padding:82px 22px 76px;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}
+.eyebrow{color:#dfc18a;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:800}
+h1{font-size:clamp(38px,5.5vw,68px);line-height:1.04;letter-spacing:-.045em;margin:18px 0}.hero p{color:#d7e0e2;line-height:1.8;max-width:520px;font-size:16px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-art{min-height:340px;position:relative;border:1px solid rgba(255,255,255,.2);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025));display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(220,190,135,.5);border-radius:50%;right:-60px;top:-75px}.hero-art:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(220,190,135,.35);border-radius:50%;left:-75px;bottom:-95px}
+.furniture-mark{position:relative;width:78%;height:210px;border-bottom:13px solid #b78e5c;z-index:1}
+.furniture-mark .back{position:absolute;left:18%;top:24px;width:64%;height:105px;border-radius:12px 12px 4px 4px;background:linear-gradient(135deg,#d8c4a1,#a98458);box-shadow:inset 0 -10px 0 rgba(65,43,26,.12)}
+.furniture-mark .seat{position:absolute;left:12%;top:119px;width:76%;height:42px;border-radius:8px;background:linear-gradient(90deg,#b18a5e,#e0c9a3,#a67e52)}
+.furniture-mark .leg{position:absolute;top:157px;width:10px;height:43px;background:#7e6042}.furniture-mark .l1{left:20%}.furniture-mark .l2{right:20%}
+.art-label{position:absolute;bottom:22px;right:24px;color:#e4d2b0;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+section{padding:76px 22px}.container{max-width:1160px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,42px);color:var(--navy);margin:8px 0 0;letter-spacing:-.035em}.section-head p{max-width:460px;color:var(--muted);line-height:1.7;margin:0;font-size:14px}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-card{background:var(--navy);color:#fff;border-radius:var(--radius);padding:36px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}.about-card strong{font-size:30px;line-height:1.2}.about-copy p{color:var(--muted);line-height:1.85}.stat-row{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}.stat{border-left:2px solid var(--gold);padding-left:12px}.stat b{display:block;color:var(--navy);font-size:19px}.stat span{font-size:11px;color:var(--muted)}
+.projects{background:#fff}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}.project-photo{height:220px;background:linear-gradient(135deg,#e8e1d5,#c6b69c);display:flex;align-items:center;justify-content:center;color:#6b6255;position:relative;overflow:hidden}.project-photo img{width:100%;height:100%;object-fit:cover;display:block}.photo-placeholder{text-align:center;padding:20px}.photo-placeholder span{display:block;font-size:34px;margin-bottom:8px}.project-info{padding:18px}.project-info h3{margin:0 0 7px;color:var(--navy);font-size:17px}.project-info p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.empty{grid-column:1/-1;border:1px dashed #c9c1b4;background:var(--cream);border-radius:16px;padding:38px;text-align:center;color:var(--muted)}.empty b{display:block;color:var(--navy);font-size:18px;margin-bottom:8px}
+.cta{background:var(--navy);color:#fff}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:clamp(27px,4vw,40px);margin:8px 0}.cta p{color:#d2dcdf;line-height:1.7;max-width:580px}
+footer{background:#10212d;color:#d5dfe2;padding:30px 22px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px}
+#editorToggle{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 8px 28px #10212d40}
+#admin{position:fixed;inset:0;z-index:30;background:#10182099;display:none;justify-content:flex-end}
+#admin.open{display:flex}.panel{width:min(520px,100%);height:100%;overflow:auto;background:#fff;padding:24px;box-shadow:-15px 0 45px #0002}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.panel h2{margin:0;color:var(--navy)}.tabs{display:flex;gap:8px;margin:18px 0}.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 13px;font-size:12px;font-weight:700}.tab.active{background:var(--navy);color:#fff}.field{display:block;margin:14px 0}.field span{display:block;font-size:12px;font-weight:750;margin-bottom:7px;color:#43515a}.field input,.field textarea{width:100%;border:1px solid #d9dfe1;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink)}.field textarea{min-height:92px;resize:vertical}.hint{font-size:11px;color:var(--muted);line-height:1.6}.admin-project{border:1px solid var(--line);padding:12px;border-radius:12px;margin:12px 0;display:flex;gap:12px;align-items:center}.admin-project img{width:64px;height:58px;object-fit:cover;border-radius:8px}.admin-project .meta{flex:1;min-width:0}.admin-project b{font-size:13px;display:block}.admin-project small{color:var(--muted)}.danger{background:#fff0ee;color:#a33428;border:0;border-radius:8px;padding:8px;font-size:11px;font-weight:700}.panel-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#182f3f;color:#fff;padding:11px 16px;border-radius:999px;font-size:12px;z-index:50;display:none}
+.editing [data-editable="true"]{outline:2px dashed #d2a95f;outline-offset:4px;cursor:text}
+@media(max-width:760px){nav{display:none}.hero-inner,.about-grid{grid-template-columns:1fr}.hero-inner{padding-top:55px}.hero-art{min-height:260px}.project-grid{grid-template-columns:1fr 1fr}.section-head,.cta-inner{display:block}.section-head p{margin-top:12px}.cta .btn{margin-top:10px}}
+@media(max-width:480px){.project-grid{grid-template-columns:1fr}.project-photo{height:230px}section{padding:58px 18px}.nav{padding:13px 18px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <a href="#home" style="text-decoration:none"><div class="brand">VISHWAKARMA<small>FURNITURE WORKS</small></div></a>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Our Work</a><a href="#contact">Contact</a></nav>
+  <a class="btn small" href="#contact">Enquire Now</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+  <div>
+    <div class="eyebrow" data-editable="true">Furniture manufacturing & sales</div>
+    <h1 data-editable="true">Made for living. Built to last.</h1>
+    <p data-editable="true">Discover thoughtfully crafted furniture for homes and workplaces. Explore our completed work and get in touch to discuss a piece made for your space.</p>
+    <div class="hero-actions"><a class="btn gold" href="#projects">View Our Work</a><a class="btn light" href="#contact">Contact Us</a></div>
+  </div>
+  <div class="hero-art" aria-label="Decorative furniture illustration"><div class="furniture-mark"><div class="back"></div><div class="seat"></div><div class="leg l1"></div><div class="leg l2"></div></div><div class="art-label">Craft • Detail • Comfort</div></div>
+</div></section>
+
+<section class="about" id="about"><div class="container about-grid">
+  <div class="about-card"><div class="eyebrow">Our approach</div><strong data-editable="true">Good furniture brings a space together.</strong><div style="color:#d5c5a7;font-size:12px;letter-spacing:.08em">VISHWAKARMA FURNITURE WORKS</div></div>
+  <div class="about-copy"><div class="eyebrow">About our company</div><h2 style="font-size:34px;color:var(--navy);margin:10px 0" data-editable="true">Craftsmanship with a personal touch.</h2><p data-editable="true">Vishwakarma Furniture Works manufactures and sells furniture across a range of styles and needs. We believe in careful workmanship, practical design and helping customers find furniture that suits their space.</p><div class="stat-row"><div class="stat"><b>Made with care</b><span>Attention to detail</span></div><div class="stat"><b>Made for you</b><span>Furniture for your space</span></div></div></div>
+</div></section>
+
+<section class="projects" id="projects"><div class="container">
+  <div class="section-head"><div><div class="eyebrow">Portfolio</div><h2>Our completed work</h2></div><p>Take a look at selected furniture projects. Add photographs of your own completed work through the website editor.</p></div>
+  <div class="project-grid" id="projectGrid"><div class="empty"><b>Your project gallery starts here.</b>Open “Edit Website” to upload photos of your completed furniture work.</div></div>
+</div></section>
+
+<section class="cta" id="contact"><div class="container cta-inner"><div><div class="eyebrow">Let's talk about your space</div><h2 data-editable="true">Have a furniture project in mind?</h2><p data-editable="true">Contact Vishwakarma Furniture Works to discuss your requirements, ask a question or enquire about custom furniture.</p></div><a class="btn gold" id="contactButton" href="mailto:">Send an Enquiry</a></div></section>
+</main>
+<footer><div class="footer-inner"><div><b>VISHWAKARMA FURNITURE WORKS</b><br><span>Furniture manufacturing & sales</span></div><div id="footerContact">Add your phone and email in Edit Website.</div><div>© <span id="year"></span> Vishwakarma Furniture Works</div></div></footer>
+
+<button id="editorToggle" class="btn gold">✎ Edit Website</button>
+<div id="admin" role="dialog" aria-modal="true" aria-label="Website editor"><div class="panel">
+  <div class="panel-head"><div><div class="eyebrow">Site controls</div><h2>Website editor</h2></div><button class="btn light small" id="closeAdmin">Close ✕</button></div>
+  <p class="hint">Use the Dashboard to manage your project gallery, or turn on Visual Edit and click highlighted text on the page. Changes are saved in this browser on this device.</p>
+  <div class="tabs"><button class="tab active" data-tab="dashboard">Dashboard</button><button class="tab" data-tab="visual">Visual Edit</button><button class="tab" data-tab="contact">Contact</button></div>
+  <div id="dashboardTab">
+    <h3 style="color:var(--navy)">Completed projects</h3>
+    <p class="hint">Upload your own photos of finished furniture projects. Add a title and short description for each photo.</p>
+    <label class="field"><span>Project photo</span><input id="photoInput" type="file" accept="image/*"></label>
+    <label class="field"><span>Project title</span><input id="projectTitle" placeholder="e.g. Custom wooden wardrobe"></label>
+    <label class="field"><span>Short description</span><textarea id="projectDesc" placeholder="Describe this completed project"></textarea></label>
+    <button class="btn" id="addProject">＋ Add completed project</button>
+    <div id="adminProjects"></div>
+  </div>
+  <div id="visualTab" style="display:none">
+    <h3 style="color:var(--navy)">Visual page editing</h3>
+    <p class="hint">Turn on editing, close this panel, then tap any outlined text on the page to change it. Press Save Text when finished.</p>
+    <button class="btn" id="enableVisual">Turn on Visual Edit</button>
+    <button class="btn light" id="saveText">Save Text Changes</button>
+    <button class="btn light" id="disableVisual">Turn off Visual Edit</button>
+  </div>
+  <div id="contactTab" style="display:none">
+    <h3 style="color:var(--navy)">Business contact details</h3>
+    <label class="field"><span>Phone number</span><input id="phoneInput" placeholder="+91 ..."></label>
+    <label class="field"><span>Email address</span><input id="emailInput" type="email" placeholder="you@example.com"></label>
+    <label class="field"><span>Business location (optional)</span><input id="addressInput" placeholder="City, area"></label>
+    <button class="btn" id="saveContact">Save Contact Details</button>
+    <p class="hint">These details appear in the website footer. The enquiry button opens the visitor's email app.</p>
+  </div>
+  <div class="panel-actions"><button class="btn light" id="exportData">Export backup</button><button class="btn light" id="resetData">Reset demo content</button></div>
+  <p class="hint">Important: this starter version stores edits and uploaded photos in this browser only. To make changes appear for every website visitor after publishing, connect a shared database or CMS before launch.</p>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+const KEY='vfw_site_v1';
+let state={projects:[],phone:'',email:'',address:'',text:{}};
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'{}');state={...state,...s};}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){notify('Storage is full. Try smaller photos.');}}
+function notify(msg){$('toast').textContent=msg;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2600);}
+function renderProjects(){
+ const grid=$('projectGrid'),admin=$('adminProjects');
+ if(!state.projects.length){grid.innerHTML='<div class="empty"><b>Your project gallery starts here.</b>Open “Edit Website” to upload photos of your completed furniture work.</div>';admin.innerHTML='<p class="hint">No projects added yet.</p>';return;}
+ grid.innerHTML=state.projects.map(p=>`<article class="project-card"><div class="project-photo"><img src="${p.photo}" alt="${escapeHtml(p.title)}"></div><div class="project-info"><h3>${escapeHtml(p.title)}</h3><p>${escapeHtml(p.desc)}</p></div></article>`).join('');
+ admin.innerHTML=state.projects.map((p,i)=>`<div class="admin-project"><img src="${p.photo}" alt=""><div class="meta"><b>${escapeHtml(p.title)}</b><small>${escapeHtml(p.desc).slice(0,65)}</small></div><button class="danger" data-delete="${i}">Delete</button></div>`).join('');
+ admin.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>{state.projects.splice(Number(b.dataset.delete),1);save();renderProjects();notify('Project removed');});
+}
+function escapeHtml(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function renderContact(){
+ const parts=[state.phone,state.email,state.address].filter(Boolean);
+ $('footerContact').textContent=parts.length?parts.join(' • '):'Add your phone and email in Edit Website.';
+ $('contactButton').href=state.email?'mailto:'+encodeURIComponent(state.email):'#contact';
+ $('phoneInput').value=state.phone||'';$('emailInput').value=state.email||'';$('addressInput').value=state.address||'';
+}
+function applyText(){document.querySelectorAll('[data-editable="true"]').forEach((el,i)=>{if(state.text[i]!==undefined)el.textContent=state.text[i];});}
+function storeText(){const obj={};document.querySelectorAll('[data-editable="true"]').forEach((el,i)=>obj[i]=el.textContent.trim());state.text=obj;save();notify('Text changes saved on this device');}
+function openAdmin(){$('admin').classList.add('open');}
+function closeAdmin(){$('admin').classList.remove('open');}
+$('editorToggle').onclick=openAdmin;$('closeAdmin').onclick=closeAdmin;
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');['dashboard','visual','contact'].forEach(n=>$(n+'Tab').style.display=n===t.dataset.tab?'block':'none');});
+$('addProject').onclick=()=>{
+ const f=$('photoInput').files[0],title=$('projectTitle').value.trim(),desc=$('projectDesc').value.trim();
+ if(!f||!title){notify('Choose a photo and enter a project title');return;}
+ if(f.size>1200000){notify('Please choose a photo under 1.2 MB for this starter version');return;}
+ const reader=new FileReader();reader.onload=()=>{state.projects.unshift({photo:reader.result,title,desc});save();renderProjects();$('photoInput').value='';$('projectTitle').value='';$('projectDesc').value='';notify('Completed project added');};reader.readAsDataURL(f);
+};
+$('enableVisual').onclick=()=>{document.body.classList.add('editing');closeAdmin();notify('Tap any outlined text to edit it');};
+$('disableVisual').onclick=()=>{document.body.classList.remove('editing');};
+$('saveText').onclick=()=>{storeText();document.body.classList.remove('editing');};
+$('saveContact').onclick=()=>{state.phone=$('phoneInput').value.trim();state.email=$('emailInput').value.trim();state.address=$('addressInput').value.trim();save();renderContact();notify('Contact details saved');};
+$('exportData').onclick=()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='vishwakarma-furniture-backup.json';a.click();URL.revokeObjectURL(a.href);};
+$('resetData').onclick=()=>{if(confirm('Reset all local edits, contact details and uploaded project photos?')){localStorage.removeItem(KEY);state={projects:[],phone:'',email:'',address:'',text:{}};applyText();renderProjects();renderContact();notify('Demo content reset');}};
+$('year').textContent=new Date().getFullYear();
+load();applyText();renderProjects();renderContact();
+</script>
+</body></html>
